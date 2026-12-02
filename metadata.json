@@ -1,0 +1,6 @@
+{
+  "name": "Shell UK Careers & Digital Innovation Portal",
+  "description": "Powering progress across global energy operations, intelligent AI automation, and capital transformation programmes at Shell plc UK.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
